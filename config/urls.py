@@ -6,7 +6,7 @@ from tasks.views import TaskViewSet
 from rest_framework_simplejwt import views as jwt_views
 
 router = DefaultRouter()
-router.register(r'projects', ProjectViewSet)
+router.register(r'projects', ProjectViewSet, basename='project')
 router.register(r'tasks', TaskViewSet, basename='task')
 
 
