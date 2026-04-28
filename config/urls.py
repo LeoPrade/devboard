@@ -18,4 +18,5 @@ urlpatterns = [
     path('', include('users.urls')),
     path('', include('projects.urls')),
     path('', include('tasks.urls')),
+    path('accounts/', include('allauth.urls')),
 ]
